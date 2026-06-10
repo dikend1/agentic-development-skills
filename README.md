@@ -35,4 +35,3 @@ There are no ExecPlans in this workspace. OpenSpec changes are the execution sur
 ## Agent Rule
 
 Do not ask an agent to "build the MVP" from chat context. The agent should read the design docs and OpenSpec change, then execute the approved `tasks.md` sequentially.
-# agentic-development-skills
